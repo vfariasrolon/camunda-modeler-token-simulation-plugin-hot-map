@@ -30,3 +30,8 @@ verificacion/util.mjs
 # Carpeta de capturas que sube el usuario para reportar un problema visual: son
 # evidencia de un reporte, no material del plugin. No se versionan.
 imagenes/
+
+# Artefacto derivado: se regenera con `node entorno-qwen/empaquetar.mjs`, que ademas
+# corre las pruebas del paquete antes de crearlo. Se versiona la FUENTE (entorno-qwen/),
+# no el zip.
+entorno-qwen.zip

@@ -6,6 +6,15 @@
 > para que el usuario tenga, en **toda sesión nueva**, los mismos selectores que ya usa en su
 > entorno de siempre. No lo leas y pases de largo: **haz §3**.
 >
+> ---
+>
+> **Si además tienes la carpeta `entorno-qwen/`**, no hagas §3 a mano: ejecuta
+> `node instalar.mjs` y luego `node verificar.mjs`. Ese instalador escribe lo mismo que
+> explica este documento, pero **fusiona** en vez de sobrescribir, hace copia de seguridad,
+> y **se valida a sí mismo** —incluida la declaración de razonamiento, que es la que más
+> fácil se escribe mal y peor se diagnostica—. Este documento queda como la explicación del
+> *por qué* de cada clave, y como referencia para cuando no haya carpeta.
+>
 > **Verificado el:** 2026-09-22 contra la configuración en disco y contra la documentación
 > oficial de Qwen Code CLI.
 
